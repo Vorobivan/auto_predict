@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+/state/
+/data/
+/cars.csv
+/auto_predict-linux-amd64.tar
+.DS_Store

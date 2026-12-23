@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements.docker.txt
+!requirements.lock.txt
+!daily_pipeline.py
+!autoru.py
+!autoru_daily.py
+!car_photos.py
+!telegram_history.py
+!post_tags.json
